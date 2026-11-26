@@ -4,8 +4,6 @@ An interactive e-commerce dashboard built in Excel using a star-schema data mode
 
 ## 📊 Dashboard Overview
 
-![E-Commerce Dashboard]
-
 The `Dashboards` contains:
 * **Quarterly orders (`What are the total orders in each quarters?`)** and **quarterly revenue (`Revenue in each quarters`)** placed on separate cards for clearer scaling and filtering stability.
 * **SLA rates by product category (`What are the SLA Category rates by product types?`)** shown as a 100% stacked bar chart (`Late Deliveries`, `Normal Deliveries`, `Fast Deliveries`).
